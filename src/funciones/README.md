@@ -319,9 +319,6 @@ Resultado:
  [1, 2, 3],
  [1, 2, 3]]
 ```
-Conclusión:
-
-List Comprehension es una herramienta de Python que permite crear listas, realizar operaciones y aplicar condiciones de manera más fácil, rápida y con menos líneas de código.
 
 ## DICCIONARIOS POR COMPRENSION
 
@@ -368,7 +365,4 @@ print(dobles)
 Resultado:
 
 {1: 2, 2: 4, 3: 6}
-``` 
-Conclusión:
-
-Los diccionarios por comprensión permiten crear diccionarios en una sola línea de código, utilizando condiciones y operaciones. Su estructura utiliza llaves "{}" y permite guardar datos mediante claves y valores.
+```
